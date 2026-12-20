@@ -73,4 +73,4 @@ It's also a TUI workaround for [anomalyco/opencode#56065](https://github.com/ano
 
 ## License
 
-Apache-2.0
+[MITNC-1.0](LICENSE)
